@@ -9,6 +9,7 @@ Build an end-to-end SMS spam classification system that ingests the public datas
 - scikit-learn for feature extraction (`TfidfVectorizer`) and logistic regression modelling
 - numpy for numerical utilities
 - matplotlib / seaborn for exploratory visualizations when needed
+- Streamlit + Altair for interactive dashboards and visual summaries of model performance
 - Jupyter notebooks (optional) for exploratory analysis; production code lives in modules under `src/`
 
 ## Project Conventions

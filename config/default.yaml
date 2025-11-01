@@ -1,0 +1,60 @@
+paths:
+  raw_data_dir: data/raw
+  processed_data_dir: data/processed
+  artifacts_dir: artifacts
+  decisions_dir: docs/decisions
+
+data:
+  dataset_url: https://raw.githubusercontent.com/PacktPublishing/Hands-On-Artificial-Intelligence-for-Cybersecurity/refs/heads/master/Chapter03/datasets/sms_spam_no_header.csv
+  raw_filename: sms_spam_no_header.csv
+  column_names:
+    - label
+    - message
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+features:
+  lowercase: true
+  stop_words: english
+  ngram_range:
+    - 1
+    - 2
+  max_features: 5000
+  norm: l2
+  sublinear_tf: true
+
+model:
+  type: logistic_regression
+  class_weight: balanced
+  max_iter: 1000
+  solver: liblinear
+  C: 1.0
+  random_state: 42
+  grid_search:
+    enabled: true
+    cv: 5
+    param_grid:
+      C:
+        - 0.5
+        - 1.0
+        - 2.0
+
+evaluation:
+  average: weighted
+  metrics:
+    - precision
+    - recall
+    - f1
+    - roc_auc
+  latency_budget_ms: 50
+  report_formats:
+    - json
+    - markdown
+
+artifacts:
+  config_filename: config.json
+  metrics_filename: metrics.json
+  report_filename: report.md
+  model_filename: model.joblib
+  vectorizer_filename: vectorizer.joblib

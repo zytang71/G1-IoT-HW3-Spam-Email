@@ -1,0 +1,66 @@
+{
+  "artifact_files": {
+    "config_filename": "config.json",
+    "metrics_filename": "metrics.json",
+    "model_filename": "model.joblib",
+    "report_filename": "report.md",
+    "vectorizer_filename": "vectorizer.joblib"
+  },
+  "artifacts_dir": "C:\\Users\\User\\Desktop\\G1\\IoT\\G1-IoT-HW3-Spam-Email\\artifacts",
+  "column_names": [
+    "label",
+    "message"
+  ],
+  "dataset_url": "https://raw.githubusercontent.com/PacktPublishing/Hands-On-Artificial-Intelligence-for-Cybersecurity/refs/heads/master/Chapter03/datasets/sms_spam_no_header.csv",
+  "decisions_dir": "C:\\Users\\User\\Desktop\\G1\\IoT\\G1-IoT-HW3-Spam-Email\\docs\\decisions",
+  "evaluation_params": {
+    "average": "weighted",
+    "latency_budget_ms": 50,
+    "metrics": [
+      "precision",
+      "recall",
+      "f1",
+      "roc_auc"
+    ],
+    "report_formats": [
+      "json",
+      "markdown"
+    ]
+  },
+  "feature_params": {
+    "lowercase": true,
+    "max_features": 5000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "norm": "l2",
+    "stop_words": "english",
+    "sublinear_tf": true
+  },
+  "model_params": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "grid_search": {
+      "cv": 5,
+      "enabled": true,
+      "param_grid": {
+        "C": [
+          0.5,
+          1.0,
+          2.0
+        ]
+      }
+    },
+    "max_iter": 1000,
+    "random_state": 42,
+    "solver": "liblinear",
+    "type": "logistic_regression"
+  },
+  "processed_data_dir": "C:\\Users\\User\\Desktop\\G1\\IoT\\G1-IoT-HW3-Spam-Email\\data\\processed",
+  "random_state": 42,
+  "raw_data_dir": "C:\\Users\\User\\Desktop\\G1\\IoT\\G1-IoT-HW3-Spam-Email\\data\\raw",
+  "raw_filename": "sms_spam_no_header.csv",
+  "stratify": true,
+  "test_size": 0.2
+}
