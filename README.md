@@ -1,4 +1,4 @@
-# SMS Spam Classifier
+﻿# SMS Spam Classifier
 
 An end-to-end pipeline for detecting SMS spam (ham vs spam) using logistic regression. The project ingests the widely-used `sms_spam_no_header.csv` dataset, performs reproducible preprocessing, trains a TF-IDF + logistic regression model, evaluates it with rich metrics, and ships an interactive Streamlit dashboard for showcasing results.
 
@@ -77,7 +77,7 @@ streamlit run streamlit_app.py
 
 ### Production Dashboard
 
-A GitHub-backed Streamlit deployment is available at: **(add your Streamlit app URL here)**.  
+A GitHub-backed Streamlit deployment is available at: https://g1-iot-hw3-spam-email-7vy6vcg3y9ziuimia6tdbd.streamlit.app/.  
 The hosted app automatically pulls the latest artefacts from `artifacts/` when the repository is updated.
 
 ### Streamlit Dashboard
@@ -128,9 +128,3 @@ Point the CLI or dashboard to a specific artefact directory when you want to ins
 2. Create a feature branch (`feature/short-description`).
 3. Ensure tests and linters pass (`pytest`, `black`, `isort`).
 4. Open a PR with context, screenshots (Streamlit), and reference to relevant specs/tasks in `openspec/`.
-
----
-
-## ⚖️ License
-
-Specify your project licence here (e.g., MIT, Apache 2.0). Replace this line once the licence is decided.
